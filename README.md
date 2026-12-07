@@ -80,7 +80,8 @@ Every push triggers the Jenkins pipeline in `Jenkinsfile`:
 3. **Docker build**
 4. **Trivy scan** for HIGH/CRITICAL vulnerabilities. This is *report-only*: findings
    are printed in the build log but don't stop the build.
-5. **Push** the image to Docker Hub as `eddiebyte/eddie-register-app:<version>-<build>`
+5. **Push** the image to Docker Hub as `eddiebyte/eddie-register-app:<version>-<build>-<git commit>`
+   (e.g. `1.1.0-3-a1b2c3d`), so every tag is unique
 6. **Update the manifest repo**: the new image tag is committed to
    [eddie-register-app-manifests](https://github.com/EddieByte/eddie-register-app-manifests)
    (`overlays/dev`), and ArgoCD deploys it to EKS
