@@ -7,7 +7,7 @@
 <% } else if (request.getParameter("loggedout") != null) { %>
   <div class="alert alert-success" role="status">You've been logged out. See you soon.</div>
 <% } %>
-  <p class="eyebrow">Welcome</p>
+  <p class="eyebrow">Welcome &middot; proof run 1</p>
   <h1>A small app, a real pipeline</h1>
   <p class="lead">This is a lightweight registration app used to exercise a fully automated CI/CD pipeline &mdash; Jenkins, SonarQube, Docker, and ArgoCD deploying to Kubernetes on EKS, with accounts stored in Amazon RDS.</p>
   <% if (navUser == null) { %>
